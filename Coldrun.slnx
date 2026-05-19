@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Modules/" />
+  <Folder Name="/Modules/Trucks/">
+    <Project Path="Trucks.Api/Trucks.Api.csproj" Id="dedbf5ab-df0c-41e3-a983-fee6d2321188" />
+    <Project Path="Trucks.Application/Trucks.Application.csproj" Id="5e2e4d93-b894-4641-a056-d527092633d3" />
+    <Project Path="Trucks.Domain/Trucks.Domain.csproj" />
+    <Project Path="Trucks.Infrastructure/Trucks.Infrastructure.csproj" Id="4666790c-be95-4096-8671-67ab7bc2270c" />
+    <Project Path="Trucks.IntegrationTests/Trucks.IntegrationTests.csproj" />
+    <Project Path="Trucks.UnitTests/Trucks.UnitTests.csproj" />
+  </Folder>
+</Solution>
